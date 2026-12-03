@@ -22,14 +22,6 @@ AI Agent 学习体系与实用技能集合，持续更新架构原理、上下�
 
 可运行的 Agent 应用与工具，目前包含每日情报系统和股票分析工具。
 
-### [Response Generation in Multi-modal Dialogues](https://github.com/lilinqin/response_generation_in_multi-modal_dialogues)
-
-多模态对话回复生成研究代码，围绕 Split Pre-Generation 与跨模态对比方法展开。
-
-### [Prompt-based Event Detection](https://github.com/lilinqin/prompt-method-for-event-detection)
-
-基于 Prompt 的中文事件检测实现与对比实验。
-
 ## 仓库导航
 
 **正在迭代**
