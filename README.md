@@ -22,12 +22,17 @@ AI Agent 学习体系与实用技能集合，持续更新架构原理、上下�
 
 可运行的 Agent 应用与工具集合，内容重构中。
 
+### [夜市切切乐](https://github.com/lilinqin/night-market-slicer)
+
+把视频里的人当水果切的网页小游戏，单文件 Canvas 实现，手机浏览器直接玩。
+
 ## 仓库导航
 
 **正在迭代**
 
 - [Agent](https://github.com/lilinqin/Agent)：学习体系、方法论与 Skills
 - [agent-apps](https://github.com/lilinqin/agent-apps)：可运行的应用与自动化工具
+- [night-market-slicer](https://github.com/lilinqin/night-market-slicer)：夜市切切乐 —— 视频里的人变水果的切切乐小游戏
 
 **研究项目**
 
@@ -43,4 +48,4 @@ AI Agent 学习体系与实用技能集合，持续更新架构原理、上下�
 
 ## 技术关键词
 
-`Python` · `PyTorch` · `LLM` · `AI Agents` · `Prompt Engineering` · `NLP` · `Next.js` · `TypeScript`
+`Python` · `PyTorch` · `LLM` · `AI Agents` · `Prompt Engineering` · `NLP` · `Next.js` · `TypeScript` · `Canvas`
