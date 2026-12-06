@@ -26,6 +26,10 @@ AI Agent 学习体系与实用技能集合，持续更新架构原理、上下�
 
 把视频里的人当水果切的网页小游戏，单文件 Canvas 实现，手机浏览器直接玩。
 
+### [仇人切切乐](https://github.com/lilinqin/nemesis-slicer)
+
+把生活里的烦人精做成卡通贴纸来切的小游戏，11 个角色 + 大老板 BOSS，全是虚构卡通形象。
+
 ## 仓库导航
 
 **正在迭代**
@@ -33,6 +37,7 @@ AI Agent 学习体系与实用技能集合，持续更新架构原理、上下�
 - [Agent](https://github.com/lilinqin/Agent)：学习体系、方法论与 Skills
 - [agent-apps](https://github.com/lilinqin/agent-apps)：可运行的应用与自动化工具
 - [night-market-slicer](https://github.com/lilinqin/night-market-slicer)：夜市切切乐 —— 视频里的人变水果的切切乐小游戏
+- [nemesis-slicer](https://github.com/lilinqin/nemesis-slicer)：仇人切切乐 —— 卡通角色版的切切乐小游戏
 
 **研究项目**
 
