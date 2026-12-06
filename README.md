@@ -20,7 +20,7 @@ AI Agent 学习体系与实用技能集合，持续更新架构原理、上下�
 
 ### [agent-apps](https://github.com/lilinqin/agent-apps)
 
-可运行的 Agent 应用与工具集合，内容重构中。
+AI Agent 应用与工具集合，仓库专门放可运行的 App（网页小游戏、小工具等）。
 
 ## 仓库导航
 
